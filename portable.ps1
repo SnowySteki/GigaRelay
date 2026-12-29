@@ -131,7 +131,7 @@ Cancel cannot recall data already sent to GigaFile.
 GigaRelay is free software under GNU GPL version 3 only, without warranty.
 See LICENSE and EXCEPTION.md for the terms and Microsoft runtime permission.
 Source code and build instructions for this release:
-https://github.com/SnowySteki/GigaRelay-Portable/tree/v$appVersion
+https://github.com/SnowySteki/GigaRelay/tree/v$appVersion
 
 Microsoft components are separately licensed. Review the terms in Licenses
 and use those components only if you agree to their terms. That folder also

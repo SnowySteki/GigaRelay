@@ -3,13 +3,13 @@
   <h1>GigaRelay</h1>
   <p>Drop folders or one ZIP. Get a GigaFile download link.</p>
   <p><strong>v1.0.1</strong> · Windows x64 · Portable · <a href="LICENSE">GPL-3.0-only</a></p>
-  <p><a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/download/v1.0.1/GigaRelay-v1.0.1-windows-x64-portable.zip"><strong>Download the portable ZIP</strong></a> · <a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/tag/v1.0.1">Release notes and checksum</a></p>
+  <p><a href="https://github.com/SnowySteki/GigaRelay/releases/download/v1.0.1/GigaRelay-v1.0.1-windows-x64-portable.zip"><strong>Download the portable ZIP</strong></a> · <a href="https://github.com/SnowySteki/GigaRelay/releases/tag/v1.0.1">Release notes and checksum</a></p>
   <img src="assets/window.png" width="510" alt="GigaRelay’s dark Windows interface with a folder drop area, archive name and save location">
 </div>
 
 ## Download and run
 
-1. Download **GigaRelay-v1.0.1-windows-x64-portable.zip** from [Releases](https://github.com/SnowySteki/GigaRelay-Portable/releases/latest). GitHub’s **Source code** archives contain the code only.
+1. Download **GigaRelay-v1.0.1-windows-x64-portable.zip** from [Releases](https://github.com/SnowySteki/GigaRelay/releases/latest). GitHub’s **Source code** archives contain the code only.
 2. Choose **Extract All** and use a new folder. Keep the supporting files beside the app.
 3. Double-click **GigaRelay.exe**. The Windows App Runtime and Visual C++ libraries are included. There is no installer.
 
@@ -35,7 +35,7 @@ GigaRelay requests 100 days of storage. Keep a backup. The size check does not v
 
 ## Platforms and feedback
 
-This release is for Windows x64. Other platforms are untested. Future work will focus on reliability and compatibility. [Report a problem or suggest a feature](https://github.com/SnowySteki/GigaRelay-Portable/issues) with your Windows version and steps to reproduce it. Leave out private paths, files and download links.
+This release is for Windows x64. Other platforms are untested. Future work will focus on reliability and compatibility. [Report a problem or suggest a feature](https://github.com/SnowySteki/GigaRelay/issues) with your Windows version and steps to reproduce it. Leave out private paths, files and download links.
 
 <details>
 <summary><strong>Build from source on Windows x64</strong></summary>
