@@ -2,21 +2,21 @@
   <img src="assets/GigaRelay.png" width="104" alt="">
   <h1>GigaRelay</h1>
   <p>Drop folders or one ZIP. Get a GigaFile download link.</p>
-  <p><strong>v1.0.0</strong> · Windows x64 · Portable · All rights reserved</p>
-  <p><a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/download/v1.0.0/GigaRelay-v1.0.0-windows-x64-portable.zip"><strong>Download the portable ZIP</strong></a> · <a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/tag/v1.0.0">Release notes and checksum</a></p>
+  <p><strong>v1.0.1</strong> · Windows x64 · Portable · <a href="LICENSE">GPL-3.0-only</a></p>
+  <p><a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/download/v1.0.1/GigaRelay-v1.0.1-windows-x64-portable.zip"><strong>Download the portable ZIP</strong></a> · <a href="https://github.com/SnowySteki/GigaRelay-Portable/releases/tag/v1.0.1">Release notes and checksum</a></p>
   <img src="assets/window.png" width="510" alt="GigaRelay’s dark Windows interface with a folder drop area, archive name and save location">
 </div>
 
 ## Download and run
 
-1. Download **GigaRelay-v1.0.0-windows-x64-portable.zip** from [Releases](https://github.com/SnowySteki/GigaRelay-Portable/releases/latest). GitHub’s **Source code** archives contain the code only.
+1. Download **GigaRelay-v1.0.1-windows-x64-portable.zip** from [Releases](https://github.com/SnowySteki/GigaRelay-Portable/releases/latest). GitHub’s **Source code** archives contain the code only.
 2. Choose **Extract All** and use a new folder. Keep the supporting files beside the app.
 3. Double-click **GigaRelay.exe**. The Windows App Runtime and Visual C++ libraries are included. There is no installer.
 
 The app is unsigned, so Windows SmartScreen may show a warning. Check the download source and compare the SHA-256 hash with the release before opening it. In PowerShell, from the download folder, run
 
 ```powershell
-Get-FileHash .\GigaRelay-v1.0.0-windows-x64-portable.zip -Algorithm SHA256
+Get-FileHash .\GigaRelay-v1.0.1-windows-x64-portable.zip -Algorithm SHA256
 ```
 
 ## Why I built it
@@ -56,4 +56,4 @@ This is a personal, vibe-coded project built with OpenAI Codex (GPT-6). The proj
 
 Built with Rust, WinUI 3, [naui-winui3](https://docs.rs/naui-winui3/), [reqwest](https://docs.rs/reqwest/) and [zip](https://docs.rs/zip/).
 
-© 2026 SnowySteki. All rights reserved. You may run the distributed app on Windows. No open-source license has been granted for the project. Third-party components retain their own licenses. Review the Microsoft terms and third-party notices in the ZIP’s **Licenses** folder before use.
+© 2026 SnowySteki. GigaRelay is free software under the [GNU General Public License, version 3 only](LICENSE), with an [additional permission for Microsoft runtimes](EXCEPTION.md). It comes without warranty. Microsoft and other third-party components retain their own terms. See the **Licenses** folder in the portable ZIP.

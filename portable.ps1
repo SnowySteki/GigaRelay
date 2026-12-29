@@ -112,4 +112,29 @@ $notices = foreach ($p in $metadata.packages) {
     foreach ($file in $files) { $file.Name; Get-Content $file.FullName -Raw }
 }
 $notices | Set-Content "$licenses\Rust-dependencies.txt" -Encoding utf8
+
+# Keep the license and matching source link with every portable build.
+$appVersion = ($metadata.packages | Where-Object name -EQ 'gigarelay').version
+Copy-Item -LiteralPath 'LICENSE', 'EXCEPTION.md' -Destination $out
+@"
+GigaRelay $appVersion | Windows x64 | Portable
+Copyright 2026 SnowySteki
+
+Extract the entire ZIP to a new folder and open GigaRelay.exe.
+Keep all files and subfolders together. No installer is required.
+
+Drop folders to create and upload one ZIP, or drop one ZIP to send it unchanged.
+Check the contents first. Anyone with the link may be able to download your
+files. The clipboard can include folder names. Keep a separate backup.
+Cancel cannot recall data already sent to GigaFile.
+
+GigaRelay is free software under GNU GPL version 3 only, without warranty.
+See LICENSE and EXCEPTION.md for the terms and Microsoft runtime permission.
+Source code and build instructions for this release:
+https://github.com/SnowySteki/GigaRelay-Portable/tree/v$appVersion
+
+Microsoft components are separately licensed. Review the terms in Licenses
+and use those components only if you agree to their terms. That folder also
+contains third-party notices. GigaRelay is independent of GigaFile and Microsoft.
+"@ | Set-Content "$out\Read me.txt" -Encoding utf8
 Write-Host "Portable folder ready at $out"
