@@ -1,0 +1,17 @@
+/target/
+/dist/
+*.exe
+*.zip
+*.pdb
+.env
+.env.*
+!.env.example
+test-files/
+tests/
+**/tests.rs
+AGENTS.md
+STATUS.md
+TODO.md
+HANDOFF.md
+HANDOVER.md
+CONVERSATIONS.md

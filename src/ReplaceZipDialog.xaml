@@ -1,0 +1,13 @@
+<ContentDialog xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               Title="Replace the existing ZIP?"
+               PrimaryButtonText="Replace" CloseButtonText="Cancel" DefaultButton="Close">
+    <StackPanel Spacing="16">
+        <StackPanel Spacing="4">
+            <TextBlock x:Name="FileName" FontWeight="SemiBold" TextWrapping="Wrap"/>
+            <TextBlock x:Name="Folder" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+        <TextBlock Text="GigaRelay will replace this file and upload the new ZIP." TextWrapping="Wrap"/>
+    </StackPanel>
+</ContentDialog>
